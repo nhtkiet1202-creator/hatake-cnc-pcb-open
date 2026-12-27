@@ -12,4 +12,7 @@ This is a work in progress. Inspect toolpaths, coordinates and machine settings 
 Developed by Nguyen Hoang Tuan Kiet with AI assistance. The panel embeds JavaScript Clipper 6.4.2.2, a translation by Timo of Angus Johnson's Clipper, under the Boost Software License 1.0, and Tom Wu's JSBN. Original notices are retained in the source; license texts are in `licenses/`.
 
 ## License
-A license for the project's original code has not yet been selected. Embedded third-party components retain their own licenses and notices.
+The project's original code is licensed under MIT (see LICENSE). Embedded third-party components retain their own licenses and notices.
+
+## Import fixtures
+The cnc-import-fixtures folder contains small SVG, DXF, Gerber, drill and image samples, including bad.svg. These are test inputs, not verified manufacturing data.
