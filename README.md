@@ -16,3 +16,13 @@ The project's original code is licensed under MIT (see LICENSE). Embedded third-
 
 ## Import fixtures
 The cnc-import-fixtures folder contains small SVG, DXF, Gerber, drill and image samples, including bad.svg. These are test inputs, not verified manufacturing data.
+
+## Manual simulation smoke check
+
+Leave the panel in "Mô phỏng" (simulation). In the drawing import section, choose `cnc-import-fixtures/test.svg`. In one manual check the display reported 3 strokes and an approximately 32.1 x 21.0 mm area. The log said the lower-left boundary was moved to (0, 0); do not assume separately imported files retain a common origin.
+
+Choosing `bad.svg` produced an unsupported SVG text message. The previous drawing remained visible, so check the log rather than treating the old preview as the new file. Convert SVG text to paths; the message also excludes embedded images, CSS, clip/mask and use.
+
+`test.gbr` and `test.drl` alone are not a complete PCB set. When selected together in the PCB-set flow, the panel reported a missing Edge.Cuts or copper layer and did not load a board.
+
+These are limited manual UI observations, not automated regression tests or proof of geometry, controller behavior or machining quality. No machine was connected or run during these checks.
